@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Kenari Art Exhibition project detail">
-<title>Project — KENARI ART EXHIBITION</title>
+<meta name="description" content="Alvandra Kreasi project detail">
+<title>Project — Alvandra Kreasi</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="project-detail-page">
 <header class="site-header">
   <a class="brand" href="index.html#home">
-    <img src="assets/kenari-art-logo.jpg" alt="Kenari Art">
-    <span>KENARI ART</span>
+    <img src="assets/alvandra-kreasi-logo.jpg" alt="Alvandra Kreasi">
+    <span>Alvandra Kreasi</span>
   </a>
 
   <button class="menu-toggle" id="projectMenuToggle"
@@ -39,7 +39,7 @@
   </div></section>
   <section class="detail-info"><div class="container detail-info-grid"><div><span class="eyebrow">PROJECT INFORMATION</span><h2 id="detailInfoTitle"></h2></div><div><p id="detailDescription"></p><a class="outline-button dark-button" href="index.html#contact">DISCUSS THIS PROJECT <span>→</span></a></div></div></section>
 </main>
-<footer><div class="container footer-inner"><span>© 2026 KENARI ART EXHIBITION</span><a href="index.html#projects">ALL PROJECTS ↑</a></div></footer>
+<footer><div class="container footer-inner"><span>© 2026 Alvandra Kreasi</span><a href="index.html#projects">ALL PROJECTS ↑</a></div></footer>
 <script>
 const projects = [
   {id:1, name:'NEO', slug:'neo'},
@@ -83,7 +83,7 @@ const projects = [
   };
 });
 const params=new URLSearchParams(location.search); const index=Math.max(0,Math.min(19,(parseInt(params.get('project'),10)||1)-1)); const p=projects[index];
-document.title=p.title+' — KENARI ART EXHIBITION';
+document.title=p.title+' — Alvandra Kreasi';
 document.getElementById('detailCategory').textContent=p.category;
 document.getElementById('detailTitle').textContent=p.title;
 document.getElementById('detailIntro').textContent=p.intro;

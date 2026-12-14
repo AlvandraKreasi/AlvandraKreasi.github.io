@@ -554,3 +554,26 @@ img {
 }
 
 
+/* NAVBAR LOGO */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.brand img {
+    width: 150px;
+    height: 55px;
+    object-fit: contain;
+    object-position: left center;
+    display: block;
+}
+
+/* Tampilan HP */
+@media (max-width: 768px) {
+    .brand img {
+        width: 120px;
+        height: 48px;
+    }
+}

@@ -553,3 +553,21 @@ img {
     }
 }
 
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 15px;
+    flex-shrink: 0;
+}
+
+.brand img {
+    width: 130px;
+    height: 55px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    background: transparent;
+}

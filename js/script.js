@@ -20,7 +20,7 @@ let current=0;const slideDuration=3000;
 function showSlide(index){slides.forEach((s,i)=>s.classList.toggle('active',i===index));current=index;progress.style.transition='none';progress.style.width='0%';requestAnimationFrame(()=>{progress.style.transition=`width ${slideDuration}ms linear`;progress.style.width='100%';});}
 showSlide(0);setInterval(()=>showSlide((current+1)%slides.length),slideDuration);
 
-const title='KENARI ART EXHIBITION';let ti=0;
+const title='Alvandra Kreasi';let ti=0;
 function typeTitle(){if(ti<=title.length){typedTitle.textContent=title.slice(0,ti++);setTimeout(typeTitle,90);}else{setTimeout(()=>{ti=0;typeTitle();},2200);}}typeTitle();
 
 const projectCards=[...document.querySelectorAll('.project-card')];
@@ -42,7 +42,7 @@ if(contactForm){
       formMessage.textContent='Thank you. Your message has been sent successfully.';
       contactForm.reset();
     }catch(error){
-      formMessage.textContent='Sorry, your message could not be sent. Please email hello@kenariart.id directly.';
+      formMessage.textContent='Sorry, your message could not be sent. Please email hello@AlvandraKreasi.id directly.';
     }finally{
       button.disabled=false;
       button.innerHTML=originalText;
